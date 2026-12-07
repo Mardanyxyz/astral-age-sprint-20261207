@@ -1,0 +1,7 @@
+A shorter, lighter run of the same idea: entrants build a program that writes one vertical MP4 video, 30 to 90 seconds long, as the pilot for an 80s New Age space magic fantasy series. Nebula skies, chrome geometry, glowing sigils, synth pads, a hooded traveller who turns up in the first shot and has to be remembered by the last.
+
+The entry makes everything itself. Original characters, original visuals, original audio, no real people, no borrowed clips, art, music, logos or characters from other properties. The sponsor owns a brand new TikTok and needs a first clip that raises no rights questions, so an entry built entirely from its own output is the whole point.
+
+Running the program writes the video file and prints its path. Videos are scored on how strongly the 80s New Age space magic fantasy mood comes through, how striking and original the characters and imagery are, whether the opening seconds grab a viewer, how well the runtime is spent, and whether the file is good enough to post as it is.
+
+Make a vertical video, 30 to 90 seconds long, as the pilot for an 80s New Age space magic fantasy series, and hand in a sheet of its stills. Everything in it comes from your entry: original characters, original visuals, original sound, nothing borrowed.
